@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jan Dance</title>
 <meta name="apple-mobile-web-app-title" content="Jan Dance">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="application-name" content="Jan Dance">
 <meta name="theme-color" content="#d6336c">
-<link rel="apple-touch-icon" sizes="180x180" href="jan-dance-icon-180.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://minhtoan2351998-a11y.github.io/jan-dance/jan-dance-icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="jan-dance-icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
@@ -22,16 +24,12 @@ p{color:#8a6b7a;font-size:14px;max-width:320px;margin:14px auto 0}
 <img src="jan-dance-icon-512.png" alt="Jan Dance">
 <h1 style="margin:16px 0 0;font-size:26px">Jan Dance</h1>
 <a id="go" href="https://script.google.com/macros/s/AKfycbyuMkzrq71vFQixPDIkubZERprDrYYPUAXqK3f2okRwSgzZ6gpjjFUUANXNk-9ZipVf/exec">Mở app quản lý học viên</a>
-<p>Thêm trang này ra màn hình chính: bấm nút Chia sẻ, chọn "Thêm vào MH chính".</p>
+<p>Thêm trang này ra màn hình chính: đang ở trang này, bấm nút Chia sẻ, chọn "Thêm vào MH chính".</p>
 </main>
 <script>
-// Lần đầu mở: hiện trang để thêm ra màn hình chính. Những lần sau (bấm từ biểu tượng): mở thẳng app.
-// Muốn xem lại trang này thì thêm ?them vào cuối địa chỉ.
-try{
-  var stay=/[?&]them\b/.test(location.search);
-  if(!stay && localStorage.getItem('jd-da-them')) location.replace(document.getElementById('go').href);
-  localStorage.setItem('jd-da-them','1');
-}catch(e){}
+// Chỉ tự mở app khi bấm từ biểu tượng ngoài màn hình chính (chế độ ứng dụng).
+// Mở bằng Safari thì luôn hiện trang này để chị thêm ra màn hình chính.
+if (window.navigator.standalone === true) location.replace(document.getElementById('go').href);
 </script>
 </body>
 </html>
