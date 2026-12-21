@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Dance</title>
+<meta name="apple-mobile-web-app-title" content="Jan Dance">
+<meta name="application-name" content="Jan Dance">
+<meta name="theme-color" content="#d6336c">
+<link rel="apple-touch-icon" sizes="180x180" href="jan-dance-icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="jan-dance-icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff5f8;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#2a1650;text-align:center}
+img{width:120px;height:120px;border-radius:28px;box-shadow:0 8px 24px rgba(214,51,108,.3)}
+a{display:inline-block;margin-top:18px;padding:12px 22px;border-radius:14px;background:#d6336c;color:#fff;text-decoration:none;font-weight:700}
+p{color:#8a6b7a;font-size:14px;max-width:320px;margin:14px auto 0}
+</style>
+</head>
+<body>
+<main>
+<img src="jan-dance-icon-512.png" alt="Jan Dance">
+<h1 style="margin:16px 0 0;font-size:26px">Jan Dance</h1>
+<a id="go" href="https://script.google.com/macros/s/AKfycbyuMkzrq71vFQixPDIkubZERprDrYYPUAXqK3f2okRwSgzZ6gpjjFUUANXNk-9ZipVf/exec">Mở app quản lý học viên</a>
+<p>Thêm trang này ra màn hình chính: bấm nút Chia sẻ, chọn "Thêm vào MH chính".</p>
+</main>
+<script>
+// Lần đầu mở: hiện trang để thêm ra màn hình chính. Những lần sau (bấm từ biểu tượng): mở thẳng app.
+// Muốn xem lại trang này thì thêm ?them vào cuối địa chỉ.
+try{
+  var stay=/[?&]them\b/.test(location.search);
+  if(!stay && localStorage.getItem('jd-da-them')) location.replace(document.getElementById('go').href);
+  localStorage.setItem('jd-da-them','1');
+}catch(e){}
+</script>
+</body>
+</html>
