@@ -1,4 +1,6 @@
 # Jan Dance
 
-- `index.html`: app quản lý học viên Jan Dance (mở toàn màn hình khi thêm vào Màn hình chính). Dữ liệu đọc/ghi qua Apps Script, đăng nhập bằng mã PIN ở tab "Mã PIN" của file tổng.
-- `mo-app.html`: trang mở app cũ (dự phòng), dẫn tới link Apps Script.
+App đã chuyển sang https://jandancevn.github.io/ (trang này tự chuyển hướng).
+
+- `app-cu.html`: bản app cũ (dự phòng).
+- `mo-app.html`: trang mở app Apps Script cũ (dự phòng).
